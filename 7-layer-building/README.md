@@ -2,7 +2,7 @@
 
 A seven-floor office building network built in GNS3, with one VLAN per floor, a core switch, and a router providing inter-VLAN routing and access control.
 
-![Topology](<configs/7 layer building.png>)
+[![Topology](<configs/7 layer building.png>)](https://github.com/RizwanJamilDE/network-projects/blob/main/7-layer-building/configs/Topology.png)
 
 ## What is implemented
 - 7 VLANs (10 to 70), one per floor, each on its own /24 subnet: 192.168.10.0/24 to 192.168.70.0/24
